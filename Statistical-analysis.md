@@ -1,23 +1,7 @@
 # Statistical analysis
 
 
-<style type="text/css">
-	table.tableizer-table {
-		font-size: 12px;
-		border: 1px solid #CCC; 
-		font-family: Arial, Helvetica, sans-serif;
-	} 
-	.tableizer-table td {
-		padding: 4px;
-		margin: 3px;
-		border: 1px solid #CCC;
-	}
-	.tableizer-table th {
-		background-color: #104E8B; 
-		color: #FFF;
-		font-weight: bold;
-	}
-</style>
+
 <table class="tableizer-table">
 <thead><tr class="tableizer-firstrow"><th>portals</th><th colspan="3">Article content</th><th colspan="3">Article headline</th><th>&nbsp;</th></tr></thead><tbody>
  <tr><td>&nbsp;</td><td>Avg. words</td><td>Avg. characters</td><td>Mdn. characters</td><td>Avg. words</td><td>Avg. characters</td><td>Mdn. characters</td></tr>
