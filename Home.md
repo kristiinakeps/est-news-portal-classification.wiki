@@ -4,17 +4,19 @@ This project is part of the LTAT.01.001 Natural language processing course in th
 
 Here you can find the project report:
 
-Abstract
+[Abstract](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Abstract)
 
-Introduction
+[Introduction](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Introduction)
 
-Data gathering
+[Related work](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Related-work)
 
-Statistical analysis
+[Data gathering](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Data-gathering)
 
-Models
+[Statistical analysis](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Statistical-analysis)
 
-Replication of an article
+[Models](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Models)
 
-Conclusion
+[Replication of an article](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Replication-of-an-article)
+
+[Conclusion](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Conclusion)
 
