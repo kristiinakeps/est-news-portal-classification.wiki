@@ -2,7 +2,6 @@
 
 
 | portals      | Article content |                 |                 | Article headline |                 |                 |
-|--------------|-----------------|-----------------|-----------------|------------------|-----------------|-----------------|
 |              | Avg. words      | Avg. characters | Mdn. characters | Avg. words       | Avg. characters | Mdn. characters |
 | postimees    | 178             | 1184            | 872             | 7                | 53              | 53              |
 | elu24        | 189             | 1160            | 823             | 9                | 62              | 61              |
