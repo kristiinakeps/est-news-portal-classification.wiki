@@ -1,3 +1,3 @@
 # Abstract
 
-The aim of this project was to collect articles from seven different Estonian news portals, do some statistical analysis on the data and create models to classify the articles to different news portals. Another part of the project was to replicate an existing article and see if the results are similar for Estonian data. 
+The aim of this project was to collect articles from seven different Estonian news portals, do some statistical analysis on the data and create models to classify the articles to different news portals. Another part of the project was to replicate an existing article and see if the results are similar for Estonian data. CNN and EstBERT were used for classification and the best CNN model achieved accuracy of 85% on the test set after training for 10 epochs on a dataset that contained up to 10 000 articles from each news portal. The results might be even better with a larger training set.
