@@ -3,7 +3,7 @@
 
 
 <table class="tableizer-table">
-<thead><tr class="tableizer-firstrow"><th>portals</th><th colspan="3">Article content</th><th colspan="3">Article headline</th></tr></thead><tbody>
+<thead><tr class="tableizer-firstrow"><th rowspan="2">portals</th><th colspan="3">Article content</th><th colspan="3">Article headline</th></tr></thead><tbody>
  <tr><td>&nbsp;</td><td>Avg. words</td><td>Avg. characters</td><td>Mdn. characters</td><td>Avg. words</td><td>Avg. characters</td><td>Mdn. characters</td></tr>
  <tr><td>postimees</td><td>178</td><td>1184</td><td>872</td><td>7</td><td>53</td><td>53</td></tr>
  <tr><td>elu24</td><td>189</td><td>1160</td><td>823</td><td>9</td><td>62</td><td>61</td></tr>
