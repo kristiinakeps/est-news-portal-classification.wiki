@@ -2,7 +2,7 @@
 
 This project is part of the LTAT.01.001 Natural language processing course in the University of Tartu in spring 2020/21.
 
-Here you can find the project report:
+The project report is divided to the following pages:
 
 [Abstract](https://github.com/kristiinakeps/est-news-portal-classification/wiki/Abstract)
 
