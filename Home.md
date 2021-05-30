@@ -22,3 +22,6 @@ The project report is divided to the following pages:
 
 [Conclusion](https://github.com/kristiinakeps/est-news-portal-classification/wiki/9.-Conclusion)
 
+## Note
+We found a mistake in our dataset, all the articles from Uued Uudised contained the sentences "Järgneb Google reklaam. Uute uudiste toimetus ei vastuta Google algoritmide poolt personaalselt teile suunatud reklaamide sisu eest. Soovitame usaldada ainult tuntud ja usaldusväärseid kaubamärke.". This means the model was able to cheat and classify articles from Uued Uudised perfectly. We cleaned the data and trained the model again and achieved an accuracy of 81% instead of 85%.
+
